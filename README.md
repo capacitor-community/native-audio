@@ -31,7 +31,7 @@
 
 All audio place in specific platform folder
 
-Andoid: `android/app/src/assets`
+Android: `android/app/src/main/assets`
 
 iOS: `ios/App/App/sounds`
 

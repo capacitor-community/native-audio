@@ -13,7 +13,6 @@
     "dist/",
     "CapacitorCommunityNativeAudio.podspec",
     "ios/Sources",
-    "ios/Tests",
     "Package.swift"
   ],
   "keywords": [
