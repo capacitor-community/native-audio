@@ -2,6 +2,22 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [9.0.0](https://github.com/capacitor-community/native-audio/compare/v8.0.0...v9.0.0) (2026-12-14)
+
+
+### ⚠ BREAKING CHANGES
+
+* update to Capacitor 9 ([#186](https://github.com/capacitor-community/native-audio/issues/186))
+
+### Features
+
+* update to Capacitor 9 ([#186](https://github.com/capacitor-community/native-audio/issues/186)) ([0d70510](https://github.com/capacitor-community/native-audio/commit/0d705106d8ed2a6524550d2f7dd5e528da10aaec))
+
+
+### Bug Fixes
+
+* **android:** AGP 9.0 no longer supports proguard-android.txt ([#182](https://github.com/capacitor-community/native-audio/issues/182)) ([5424a43](https://github.com/capacitor-community/native-audio/commit/5424a436659a9b731c554817a3ad15b17b1ee5c3))
+
 ## [8.0.0](https://github.com/capacitor-community/native-audio/compare/v7.0.1...v8.0.0) (2025-12-30)
 
 
