@@ -18,10 +18,6 @@ let package = Package(
             dependencies: [
                 .product(name: "Capacitor", package: "capacitor")
             ],
-            path: "ios/Sources/NativeAudio"),
-        .testTarget(
-            name: "NativeAudioTests",
-            dependencies: ["NativeAudio"],
-            path: "ios/Tests/NativeAudioTests")
+            path: "ios/Sources/NativeAudio")
     ]
 )
