@@ -176,8 +176,7 @@ public class NativeAudio: CAPPlugin, CAPBridgedPlugin {
         let audioId = call.getString(Constant.AssetIdKey) ?? ""
         if self.audioList.count > 0 {
             let asset = self.audioList[audioId]
-            if asset != nil && asset is AudioAsset {
-                let audioAsset = asset as! AudioAsset
+            if let audioAsset = asset as? AudioAsset {
                 audioAsset.unload()
                 self.audioList[audioId] = nil
             }
@@ -249,7 +248,7 @@ public class NativeAudio: CAPPlugin, CAPBridgedPlugin {
                     if FileManager.default.fileExists(atPath: basePath ?? "") {
                         if !complex {
                             let pathUrl = URL(fileURLWithPath: basePath ?? "")
-                            let soundFileUrl: CFURL = CFBridgingRetain(pathUrl) as! CFURL
+                            let soundFileUrl = pathUrl as CFURL
                             var soundId = SystemSoundID()
                             AudioServicesCreateSystemSoundID(soundFileUrl, &soundId)
                             self.audioList[audioId] = NSNumber(value: Int32(soundId))
